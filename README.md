@@ -116,6 +116,9 @@ write memory
 ```
 ### OUTPUT
 
+<img width="1920" height="1200" alt="Screenshot (146)" src="https://github.com/user-attachments/assets/ecd21962-0a30-484f-8f20-6ec4b06807df" />
+
+
 <img width="1920" height="1200" alt="Screenshot (142)" src="https://github.com/user-attachments/assets/f3f60320-020c-4499-a100-47b5245a17a6" />
 
 
